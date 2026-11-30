@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="theme-color" content="#4A2C1D">
+<title>LEYTI · Administration</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,600&display=swap">
+<link rel="stylesheet" href="css/admin.css">
+</head>
+<body>
+<div class="ptrans on" id="ptrans" aria-hidden="true"><span>LEYTI</span></div>
+
+<!-- NAVBAR UNIFIÉE (identique au site) -->
+<nav class="site-nav" aria-label="Navigation générale du site">
+  <div class="sn-links">
+    <a href="index.html">ACCUEIL</a>
+    <a href="index.html#boutique">BOUTIQUE</a>
+    <a href="index.html#collections">COLLECTIONS</a>
+    <a href="index.html#apropos">À PROPOS</a>
+    <a href="index.html#contact">CONTACT</a>
+  </div>
+  <a class="sn-brand" href="index.html" aria-label="LEYTI accueil">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M8 6v20h16v-5H13.5V6z" fill="currentColor"/><circle cx="22.5" cy="9.5" r="3" fill="currentColor"/></svg>
+    <span>LEYTI</span>
+  </a>
+  <div class="sn-right">
+    <a class="sn-adm on" href="admin.html">ADMIN</a>
+    <a class="sn-shop" href="index.html#commande">PANIER</a>
+  </div>
+</nav>
+
+<!-- ===== Connexion ===== -->
+<div id="login" class="login" hidden>
+  <div class="lg-bg" aria-hidden="true"><span>LEYTI</span><i class="b1"></i><i class="b2"></i><i class="st s1">✦</i><i class="st s2">✦</i></div>
+  <form class="lg-card" id="lgf">
+    <div class="logo big" aria-label="LEYTI"><svg viewBox="0 0 32 32" style="width:32px;height:32px;color:#4A2C1D"><path d="M8 6v20h16v-5H13.5V6z" fill="currentColor"/><circle cx="22.5" cy="9.5" r="3" fill="currentColor"/></svg></div>
+    <h1>Espace administrateur</h1>
+    <p id="lg-sub">Entre ton code d'accès pour gérer la boutique.</p>
+    <input class="in" id="lg-code" type="password" inputmode="numeric" autocomplete="current-password" placeholder="Code d'accès" required minlength="4">
+    <input class="in" id="lg-code2" type="password" inputmode="numeric" autocomplete="new-password" placeholder="Confirme le code" hidden minlength="4">
+    <p class="lg-err" id="lg-err" role="alert"></p>
+    <button class="btn-p wide" type="submit" id="lg-btn">Se connecter</button>
+    <a class="lg-back" href="index.html">← Retour à la boutique</a>
+  </form>
+</div>
+
+<!-- ===== Application ===== -->
+<div id="app" class="app" hidden>
+  <header class="top">
+    <a class="brand" href="#dashboard" aria-label="Tableau de bord">
+      <span class="logo" aria-hidden="true"><svg viewBox="0 0 32 32" style="width:22px;height:22px;color:#4A2C1D"><path d="M8 6v20h16v-5H13.5V6z" fill="currentColor"/><circle cx="22.5" cy="9.5" r="3" fill="currentColor"/></svg></span>
+      <span class="bt"><b>LEYTI</b><span>Administration</span></span>
+    </a>
+    <div class="tools">
+      <label class="search"><i class="dot"></i><input id="gq" type="search" placeholder="RECHERCHER" autocomplete="off" aria-label="Rechercher une commande, un client, un produit"></label>
+      <button class="bell" data-a="bell" aria-label="Notifications"><svg class="i" viewBox="0 0 24 24"><path d="M6 16V11a6 6 0 0112 0v5l1.5 2h-15z"/><path d="M10 20a2 2 0 004 0"/></svg><em id="bell-dot" hidden></em></button>
+      <button class="avatar" data-a="menu" aria-label="Menu du compte">L</button>
+    </div>
+    <div class="pop" id="gres" hidden></div>
+    <div class="pop pop-r" id="bellp" hidden></div>
+    <div class="pop pop-r" id="menup" hidden>
+      <a class="pl" href="index.html">Voir la boutique ↗</a>
+      <button class="pl" data-go="reglages">Réglages</button>
+      <button class="pl red" data-a="logout">Se déconnecter</button>
+    </div>
+  </header>
+
+  <nav class="nav" id="nav" aria-label="Navigation administrateur"></nav>
+  <main class="main" id="main"></main>
+
+  <!-- FOOTER UNIFIÉ -->
+  <footer class="adm-ftr">
+    <div class="af-top">
+      <div>
+        <h2>UNE DÉMARCHE. UNE ALLURE. UN MOUVEMENT.</h2>
+        <p>Tous droits réservés © 2026 LEYTI · Créé à Dakar. Porté partout.</p>
+      </div>
+      <div class="af-cols">
+        <div><h4>Boutique</h4><a href="index.html#boutique">Toute la boutique</a><a href="index.html#ensembles">Ensembles</a><a href="index.html#packs">Packs &amp; combos</a></div>
+        <div><h4>Collections</h4><a href="index.html#collections">Pièces rares</a><a href="index.html#collection-trajectoire">Trajectoire</a><a href="index.html#collection-cineraria">Cineraria</a></div>
+        <div><h4>Navigation</h4><a href="index.html">Accueil</a><a href="index.html#apropos">À propos</a><a href="index.html#contact">Contact</a></div>
+      </div>
+    </div>
+  </footer>
+</div>
+
+<div class="ov" id="ov" data-a="sclose"></div>
+<aside class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sh-t">
+  <div class="sh-h"><button class="sh-x" data-a="sclose" aria-label="Fermer"><svg class="i" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button><h2 id="sh-t"></h2><button class="btn-p sm" id="sh-save" data-a="ssave">Enregistrer</button></div>
+  <div class="sh-b" id="sh-b"></div>
+</aside>
+<div class="toast" id="toast" role="status"></div>
+<input type="file" id="file" accept="image/*" hidden>
+<input type="file" id="jfile" accept="application/json,.json" hidden>
+
+<script src="js/aichi-catalog.js"></script>
+<script src="js/admin.js"></script>
+</body>
+</html>
