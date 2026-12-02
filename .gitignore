@@ -3,6 +3,13 @@ Thumbs.db
 *.log
 *.tmp
 *.bak
+*.zip
+*-master.*
+*.mov
+out/
 .env
 .env.*
+.vscode/
+.idea/
+dist/
 node_modules/

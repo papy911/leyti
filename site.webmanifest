@@ -1,0 +1,21 @@
+{
+  "name": "LEYTI — Streetwear Dakar",
+  "short_name": "LEYTI",
+  "description": "Boutique streetwear africain premium à Dakar.",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#F1E7D8",
+  "theme_color": "#5A1A1F",
+  "icons": [
+    {
+      "src": "apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

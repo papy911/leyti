@@ -1,4 +1,4 @@
-/* L'Aichi · Administration — même thème (crème, bordeaux, or) et logo que la boutique */
+/* LEYTI · Administration — thème crème, bordeaux & or */
 :root{
   --g9:#2B221C;--g8:#4A2C1D;--g7:#6B3E26;--g6:#8B4513;--g5:#B5541E;
   --lime:#E3A93B;--lime2:#F7E5C0;--lime3:#FBF5E9;
@@ -24,6 +24,9 @@ input,select,textarea{font:inherit;color:inherit}
 .logo img{height:34px;width:auto;max-width:120px;object-fit:contain;mix-blend-mode:multiply;display:block}
 .logo.big{width:fit-content;height:72px;padding:8px 22px;margin:0 auto 16px;border-radius:20px;background:#F6F0E6;box-shadow:0 6px 20px rgba(84,25,29,.12)}
 .logo.big img{height:54px;max-width:180px}
+.logo-svg{width:22px;height:22px;color:#4A2C1D;display:block}
+.logo-svg.big{width:32px;height:32px}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap}
 
 /* ---------- connexion ---------- */
 .login{position:fixed;inset:0;display:grid;place-items:center;padding:20px;background:linear-gradient(140deg,#EFE3D0 0%,#F6F0E6 50%,#E8D4C2 100%);overflow:hidden}
@@ -41,7 +44,7 @@ input,select,textarea{font:inherit;color:inherit}
 
 /* ---------- coque ---------- */
 .app{min-height:100vh}
-.top{position:sticky;top:52px;z-index:30;display:flex;align-items:center;gap:12px;height:76px;padding:0 max(16px,env(safe-area-inset-right)) 0 max(16px,env(safe-area-inset-left));background:var(--g8);color:#fff}
+.top{position:sticky;top:0;z-index:30;display:flex;align-items:center;gap:12px;height:76px;padding:0 max(16px,env(safe-area-inset-right)) 0 max(16px,env(safe-area-inset-left));background:var(--g8);color:#fff}
 .brand{display:flex;align-items:center;gap:12px;min-width:0}
 .bt b{display:block;font-size:17px;font-weight:800;letter-spacing:-.01em}
 .bt span{font-size:11px;letter-spacing:.14em;text-transform:uppercase;opacity:.65}
@@ -86,7 +89,7 @@ input,select,textarea{font:inherit;color:inherit}
 @media (min-width:1024px){
   .app{display:grid;grid-template-columns:236px minmax(0,1fr);grid-template-rows:auto auto 1fr auto}
   .top{grid-column:1/-1;height:84px;padding:0 28px}
-  .nav{position:sticky;top:136px;left:auto;bottom:auto;transform:none;align-self:start;flex-direction:column;gap:4px;background:none;box-shadow:none;padding:12px 16px 20px;height:calc(100vh - 136px);overflow-y:auto}
+  .nav{position:sticky;top:84px;left:auto;bottom:auto;transform:none;align-self:start;flex-direction:column;gap:4px;background:none;box-shadow:none;padding:12px 16px 20px;height:calc(100vh - 84px);overflow-y:auto}
   .nav button{justify-content:flex-start;height:48px;padding:0 18px;font-size:13px;letter-spacing:.04em;gap:14px;color:rgba(255,255,255,.82)}
   .nav button:hover{background:rgba(255,255,255,.07);color:#fff}
   .nav button span{display:inline}
@@ -351,28 +354,8 @@ select.in{appearance:none;-webkit-appearance:none;background:#fff url("data:imag
 @media (min-width:1024px){.sticky-save{bottom:20px}}
 .sticky-save .btn-p{box-shadow:0 10px 30px rgba(16,53,25,.3)}
 
-/* Navbar unifiée (identique au site) + Footer admin */
-.site-nav{position:sticky;top:0;z-index:45;display:flex;align-items:center;justify-content:space-between;gap:12px;height:52px;padding:0 16px;background:rgba(241,231,216,.96);color:#1E1412;border-bottom:1px solid rgba(90,26,31,.16)}
-.sn-links{display:none;gap:16px;font-size:11px;letter-spacing:.13em;text-transform:uppercase;font-weight:600}
-.sn-links a:hover{color:#5A1A1F}
-.sn-brand{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:700;letter-spacing:.24em;text-transform:uppercase}
-.sn-brand svg{width:20px;height:20px}
-.sn-right{display:flex;align-items:center;gap:8px}
-.sn-adm,.sn-shop{height:32px;padding:0 12px;border-radius:99px;font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;font-weight:600;display:inline-flex;align-items:center;border:1px solid rgba(90,26,31,.4)}
-.sn-adm.on{background:#5A1A1F;border-color:#5A1A1F;color:#F5EDE0}
-.sn-shop:hover{background:#1E1412;color:#F5EDE0}
-@media(min-width:900px){.sn-links{display:flex}}
-@media(min-width:1024px){.site-nav{grid-column:1/-1;padding:0 28px}}
-.adm-ftr{background:var(--bg);border-top:1px solid var(--line);padding:28px 16px calc(92px + env(safe-area-inset-bottom));color:var(--ink)}
-@media(min-width:1024px){.adm-ftr{grid-column:2;padding:32px 32px 40px}}
-.af-top{display:grid;gap:24px;max-width:1240px;margin:0 auto}
-@media(min-width:760px){.af-top{grid-template-columns:1.1fr 1.4fr;align-items:start}}
-.af-top h2{margin:0 0 8px;font-family:var(--serif);font-size:clamp(22px,3vw,30px);font-weight:500;line-height:1.1}
-.af-top p{margin:0;color:var(--mut);font-size:12.5px}
-.af-cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
-.af-cols h4{margin:0 0 8px;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--g8)}
-.af-cols a{display:block;font-size:13px;color:var(--mut);margin-bottom:5px}
-.af-cols a:hover{color:var(--g8);text-decoration:underline}
+.adm-ftr-min{background:var(--bg);border-top:1px solid var(--line);padding:14px 16px calc(92px + env(safe-area-inset-bottom));text-align:center;font-size:12px;color:var(--mut)}
+@media(min-width:1024px){.adm-ftr-min{grid-column:2;padding:16px 32px 24px}}
 
 /* toast */
 .toast{position:fixed;left:50%;bottom:calc(92px + env(safe-area-inset-bottom));transform:translate(-50%,20px);background:var(--g9);color:#fff;padding:12px 20px;border-radius:99px;font-weight:600;font-size:13.5px;opacity:0;pointer-events:none;transition:.25s;z-index:100;max-width:92vw;text-align:center;box-shadow:0 10px 30px rgba(0,0,0,.25)}

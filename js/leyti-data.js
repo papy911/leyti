@@ -1,42 +1,48 @@
-/* Données centralisées de la marque LEYTI — modifiez uniquement ce fichier pour mettre à jour textes, médias et produits */
+/* Données centralisées de la marque LEYTI — médias vidéo du héro (LEYTI_MEDIA) et photos collections/produits */
 (function(){
   'use strict';
-  var BI = (window.AICHI && window.AICHI.BI) || {};
+  var BI = (window.LEYTI_CAT && window.LEYTI_CAT.BI) || {};
   var BRAND = {
     upper: 'LEYTI',
     display: 'Leyti',
     city: 'Dakar',
     tagline: 'Streetwear africain premium · Dakar',
-    description: 'LEYTI — Boutique streetwear à Dakar. Collections Trajectoire, World Cup 26, Cineraria et Mbëkk Mi.'
+    description: 'LEYTI — Boutique streetwear à Dakar. Collections Trajectoire, Horizon 26, Cineraria et Mbëkk Mi.'
+  };
+
+  window.LEYTI_MEDIA = {
+    hero: {
+      crossfadeMs: 800,
+      videos: [
+        {
+          id: 'v1',
+          title: 'LEYTI — Trajectoire',
+          hls: 'assets/video/v1/master.m3u8',
+          mp4: 'assets/video/v1/leyti-v1-1080p60.mp4',
+          poster: 'assets/img/v1-poster.webp',
+          lqip: 'assets/img/v1-lqip.webp'
+        },
+        {
+          id: 'v2',
+          title: "LEYTI — L'Heure Bordeaux",
+          hls: 'assets/video/v2/master.m3u8',
+          mp4: 'assets/video/v2/leyti-v2-1080p60.mp4',
+          poster: 'assets/img/v2-poster.webp',
+          lqip: 'assets/img/v2-lqip.webp'
+        }
+      ]
+    }
   };
 
   window.LEYTI_DATA = {
     brand: BRAND,
-    heroPlans: [
-      { id: 1, type: 'video', src: 'assets/leyti-promo.mp4', poster: BI.b22 || '', alt: BRAND.upper + ' — film collection Dakar' },
-      { id: 2, type: 'image', src: BI.b19 || '', alt: BRAND.upper + ' — boutique et silhouettes' },
-      { id: 3, type: 'image', src: BI.b13 || '', alt: BRAND.upper + ' — détails matière et coupe' },
-      { id: 4, type: 'image', src: BI.b05 || '', alt: BRAND.upper + ' — casquette ' + BRAND.display },
-      { id: 5, type: 'image', src: BI.b15 || '', alt: BRAND.upper + ' — intérieur boutique' }
-    ],
     collections: [
-      { id: 'trajectoire', name: 'TRAJECTOIRE', style: 'classique', img: BI.b20 || '', alt: BRAND.display + ' — collection Trajectoire' },
-      { id: 'world-cup-26', name: 'WORLD CUP 26', style: 'casual', img: BI.b16 || '', alt: BRAND.display + ' — collection World Cup 26' },
-      { id: 'cineraria', name: 'CINERARIA', style: 'ceremonie', img: BI.b14 || '', alt: BRAND.display + ' — collection Cineraria' },
-      { id: 'mbekk-mi', name: 'MBËKK MI', style: 'soiree', img: BI.b15 || '', alt: BRAND.display + ' — collection Mbëkk Mi' }
+      { id: 'trajectoire', name: 'TRAJECTOIRE', style: 'classique', img: 'assets/img/col-trajectoire.webp', video: 'assets/video/col-trajectoire.mp4', alt: BRAND.display + ' — collection Trajectoire' },
+      { id: 'horizon-26', name: 'HORIZON 26', style: 'casual', img: 'assets/img/col-horizon26.webp', video: 'assets/video/col-horizon26.mp4', alt: BRAND.display + ' — collection Horizon 26' },
+      { id: 'cineraria', name: 'CINERARIA', style: 'ceremonie', img: 'assets/img/col-cineraria.webp', video: 'assets/video/col-cineraria.mp4', alt: BRAND.display + ' — collection Cineraria' },
+      { id: 'mbekk-mi', name: 'MBËKK MI', style: 'soiree', img: 'assets/img/col-mbekk-mi.webp', video: 'assets/video/col-mbekk-mi.mp4', alt: BRAND.display + ' — collection Mbëkk Mi' }
     ],
     manifesto: ['YEEWU NAÑ', 'UBBI NAÑ', 'ÑËWLEEN'],
-    tour3d: {
-      cta: 'VISITE EN 3D',
-      caption: 'Entre dans la boutique ' + BRAND.display + ' sans bouger de chez toi.',
-      embedUrl: 'https://my.matterport.com/show/?m=SxQL3iGyoDo',
-      photos: [
-        { src: BI.b22 || '', alt: 'Boutique ' + BRAND.display + ' — espace principal', speed: 0.85 },
-        { src: BI.b19 || '', alt: 'Boutique ' + BRAND.display + ' — portants', speed: 1.1 },
-        { src: BI.b05 || '', alt: 'Boutique ' + BRAND.display + ' — casquettes', speed: 1.18 },
-        { src: BI.b06 || '', alt: 'Boutique ' + BRAND.display + ' — accessoires', speed: 0.92 }
-      ]
-    },
     newArrivalsTop: [
       { prodId: 41, ref: 'DK-001-CS', name: 'Veste Carreaux Marron', price: 100000, img: BI.b13 || '', wide: false },
       { prodId: 43, ref: 'DK-001-EN', name: 'Tenue Blazer Blanc & Palazzo', price: 100000, img: BI.b15 || '', wide: false },

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://papy911.github.io/leyti/sitemap.xml
