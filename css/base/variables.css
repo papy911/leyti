@@ -1,0 +1,44 @@
+/* LEYTI — Variables globales (palette, typographie, espacements, rayons, ombres, z-index, breakpoints) */
+
+/* Points de rupture documentés (mobile-first) : 360px | 480px | 640px | 768px | 960px | 1024px | 1280px | 1536px */
+:root {
+  /* Couleurs */
+  --cream: #F1E7D8;
+  --cream-frame: #FAF4E8;
+  --bordeaux: #5A1A1F;
+  --bordeaux2: #3E1014;
+  --taupe: #614739;
+  --brown: #4A2C1D;
+  --gold: #C6A463;
+  --ph: #9C8573;
+  --ink: #1E1412;
+  --off: #F5EDE0;
+  --white: #FFF;
+
+  /* Typographie */
+  --disp: 'Dela Gothic One', 'Arial Black', sans-serif;
+  --serif: 'Cormorant Garamond', georgia, serif;
+  --sans: 'Poppins', system-ui, -apple-system, sans-serif;
+
+  /* Rayons & ombres */
+  --radius: 12px;
+  --radius-pill: 99px;
+  --shadow: 0 10px 26px rgba(30, 20, 18, 0.12);
+  --shadow-frame: inset 0 0 0 1px rgba(198, 164, 99, 0.45), 0 16px 30px -10px rgba(34, 18, 14, 0.34), 0 4px 10px rgba(34, 18, 14, 0.16);
+
+  /* Durées */
+  --dur-fast: 0.2s;
+  --dur-med: 0.35s;
+
+  /* Échelle z-index documentée */
+  --z-header: 80;
+  --z-ann: 85;
+  --z-overlay: 95;
+  --z-drawer: 100;
+  --z-cart: 105;
+  --z-progress: 120;
+  --z-toast: 160;
+  --z-skip: 200;
+
+  color-scheme: light;
+}

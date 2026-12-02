@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" hidden>
+  <symbol id="ly-logo" viewBox="0 0 32 32">
+    <path d="M8 6v20h16v-5H13.5V6z" fill="currentColor"/>
+    <circle cx="22.5" cy="9.5" r="3" fill="currentColor"/>
+  </symbol>
+</svg>

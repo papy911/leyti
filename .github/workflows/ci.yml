@@ -1,0 +1,22 @@
+name: CI Qualité LEYTI
+
+on:
+  push:
+    branches: [main, refactor/structure]
+  pull_request:
+
+jobs:
+  quality:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run lint:js
+      - run: npm run lint:css
+      - run: npm run lint:html
+      - run: npm run check:links
+      - run: npm run build

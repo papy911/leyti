@@ -1,0 +1,158 @@
+/* LEYTI — Tiroirs menu mobile & panier */
+.drawer-menu {
+  position: fixed;
+  inset: 0;
+  z-index: var(--z-drawer);
+  background: var(--cream);
+  padding: 24px 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  transform: translateX(-100%);
+  transition: transform var(--dur-med) cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.drawer-menu.on {
+  transform: none;
+}
+
+.dr-close {
+  position: absolute;
+  top: 14px;
+  right: 16px;
+  width: 44px;
+  height: 44px;
+  font-size: 22px;
+}
+
+.dr-links {
+  display: grid;
+  gap: 18px;
+}
+
+.dr-links a {
+  font-family: var(--disp);
+  font-size: clamp(28px, 8vw, 46px);
+  color: var(--taupe);
+  line-height: 1;
+}
+
+.ov {
+  position: fixed;
+  inset: 0;
+  z-index: var(--z-overlay);
+  background: rgba(30, 20, 18, 0.48);
+}
+
+.drawer-cart {
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  width: min(380px, 92vw);
+  z-index: var(--z-cart);
+  background: var(--cream);
+  display: flex;
+  flex-direction: column;
+  padding: 16px;
+  animation: cartIn 0.22s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@keyframes cartIn {
+  from {
+    transform: translateX(100%);
+  }
+
+  to {
+    transform: none;
+  }
+}
+
+.dc-h {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid rgba(90, 26, 31, 0.2);
+  padding-bottom: 10px;
+}
+
+.dc-h h2 {
+  margin: 0;
+  font-size: 16px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.dc-h button {
+  width: 44px;
+  height: 44px;
+  font-size: 18px;
+}
+
+.dc-b {
+  flex: 1;
+  overflow: auto;
+  padding: 16px 0;
+}
+
+.c-row {
+  display: grid;
+  grid-template-columns: 64px minmax(0, 1fr) auto;
+  gap: 12px;
+  padding: 12px 0;
+  border-bottom: 1px solid rgba(90, 26, 31, 0.16);
+  align-items: start;
+}
+
+.c-row img {
+  width: 64px;
+  aspect-ratio: 3/4;
+  object-fit: cover;
+  background: var(--ph);
+}
+
+.c-row b {
+  display: block;
+  font: 600 13.5px/1.25 var(--serif);
+}
+
+.c-row small {
+  display: block;
+  color: var(--taupe);
+  font-size: 12px;
+  margin: 2px 0 8px;
+}
+
+.c-row .qty button {
+  width: 30px;
+  height: 30px;
+  font-size: 16px;
+}
+
+.c-rm {
+  font-size: 11.5px;
+  color: var(--taupe);
+  text-decoration: underline;
+  margin-top: 6px;
+  display: block;
+}
+
+.c-sum {
+  padding-top: 14px;
+  border-top: 1px solid rgba(90, 26, 31, 0.22);
+  display: grid;
+  gap: 6px;
+}
+
+.c-sum div {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13.5px;
+}
+
+.c-sum .tot {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--bordeaux);
+  margin-bottom: 8px;
+}

@@ -1,0 +1,125 @@
+/* LEYTI — Header sticky & navigation principale */
+.pc-nav,
+.pc-cart-lbl,
+.ly-stamp,
+.pc-ftr {
+  display: none;
+}
+
+.hdr {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: var(--z-header);
+  height: 56px;
+  padding: 0 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: rgba(241, 231, 216, 0.94);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border-bottom: 1px solid rgba(90, 26, 31, 0.14);
+  opacity: 0;
+  transform: translateY(-12px);
+  pointer-events: none;
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.hdr.on {
+  opacity: 1;
+  transform: translateY(0);
+  pointer-events: auto;
+}
+
+.hdr-left {
+  display: flex;
+  align-items: center;
+}
+
+.hdr-burger {
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-content: center;
+  gap: 6px;
+  margin-left: -10px;
+}
+
+.hdr-burger span {
+  display: block;
+  width: 22px;
+  height: 1.6px;
+  background: var(--ink);
+}
+
+.hdr-brand {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font: 600 12px/1 var(--sans);
+  letter-spacing: 0.26em;
+  text-transform: uppercase;
+}
+
+.hdr-logo-img {
+  height: 38px;
+  width: auto;
+  display: block;
+  object-fit: contain;
+}
+
+.ly-sym {
+  width: 22px;
+  height: 22px;
+  color: var(--ink);
+}
+
+.hdr-cart {
+  position: relative;
+  min-width: 44px;
+  height: 44px;
+  padding: 0 10px;
+  border: 1px solid var(--ink);
+  border-radius: var(--radius-pill);
+  display: grid;
+  place-items: center;
+}
+
+.hdr-right {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.hdr-cart svg {
+  width: 16px;
+  height: 16px;
+  stroke: var(--ink);
+  fill: none;
+  stroke-width: 1.7;
+}
+
+.hdr-cart em {
+  position: absolute;
+  top: -4px;
+  right: -4px;
+  min-width: 16px;
+  height: 16px;
+  border-radius: 8px;
+  background: var(--bordeaux);
+  color: var(--off);
+  font: 600 10px/16px var(--sans);
+  text-align: center;
+  padding: 0 4px;
+}
+
+body.subpage-on .hdr {
+  position: sticky;
+  top: 0;
+  opacity: 1;
+  transform: none;
+  pointer-events: auto;
+}
+

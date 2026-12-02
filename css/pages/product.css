@@ -1,0 +1,131 @@
+/* LEYTI — Fiche produit & pack */
+.pd-wrap {
+  display: grid;
+  gap: 22px;
+}
+
+.pd-gal .pd-main {
+  aspect-ratio: 3/4;
+  background: var(--ph);
+  overflow: hidden;
+}
+
+.pd-gal .pd-main img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.pd-thumbs {
+  display: flex;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.pd-thumbs button {
+  width: 64px;
+  aspect-ratio: 3/4;
+  border: 2px solid transparent;
+  overflow: hidden;
+  background: var(--ph);
+}
+
+.pd-thumbs button.on {
+  border-color: var(--bordeaux);
+}
+
+.pd-thumbs img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.pd-info h1 {
+  margin: 0 0 6px;
+  font: 600 clamp(22px, 5vw, 34px)/1.15 var(--serif);
+  color: var(--bordeaux);
+}
+
+.pd-price {
+  margin: 0 0 8px;
+  font: 600 20px/1.2 var(--serif);
+  color: var(--ink);
+}
+
+.pd-price s {
+  color: var(--taupe);
+  font-size: 15px;
+  margin-right: 8px;
+}
+
+.pd-desc {
+  margin: 0 0 16px;
+  color: var(--taupe);
+  font-size: 14px;
+}
+
+.pd-lbl {
+  display: block;
+  font-size: 11px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  font-weight: 600;
+  margin: 16px 0 8px;
+  color: var(--bordeaux);
+}
+
+.sz-row {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.sz-btn {
+  min-width: 46px;
+  height: 44px;
+  padding: 0 12px;
+  border: 1px solid rgba(90, 26, 31, 0.35);
+  background: var(--white);
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.sz-btn.on {
+  background: var(--bordeaux);
+  border-color: var(--bordeaux);
+  color: var(--off);
+}
+
+.qty {
+  display: inline-flex;
+  align-items: center;
+  border: 1px solid rgba(90, 26, 31, 0.35);
+  border-radius: var(--radius-pill);
+  background: var(--white);
+}
+
+.qty button {
+  width: 40px;
+  height: 40px;
+  font-size: 18px;
+}
+
+.qty span {
+  min-width: 28px;
+  text-align: center;
+  font-weight: 600;
+}
+
+.pd-acts {
+  display: grid;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.pd-err {
+  color: var(--bordeaux);
+  font-size: 13px;
+  margin: 8px 0 0;
+  min-height: 1em;
+  font-weight: 600;
+}

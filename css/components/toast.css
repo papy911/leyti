@@ -1,0 +1,24 @@
+/* LEYTI — Notifications toast */
+.ly-toast {
+  position: fixed;
+  left: 50%;
+  bottom: 24px;
+  transform: translate(-50%, 24px);
+  background: var(--bordeaux);
+  color: var(--off);
+  padding: 11px 20px;
+  border-radius: var(--radius-pill);
+  font-size: 13px;
+  font-weight: 500;
+  opacity: 0;
+  pointer-events: none;
+  transition: 0.25s;
+  z-index: var(--z-toast);
+  max-width: 90vw;
+  text-align: center;
+}
+
+.ly-toast.on {
+  opacity: 1;
+  transform: translate(-50%, 0);
+}

@@ -1,0 +1,139 @@
+/* LEYTI — Footer complet */
+.ftr {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+.pc-ftr {
+  display: block;
+  padding-top: 34px;
+  border-top: 1px solid rgba(90, 26, 31, 0.18);
+  overflow: hidden;
+}
+
+.pc-ftr-top {
+  display: grid;
+  gap: 24px;
+  padding-bottom: 28px;
+}
+
+.pc-slogan {
+  margin: 0 0 14px;
+  font-family: var(--serif);
+  font-size: clamp(28px, 6vw, 50px);
+  line-height: 1.05;
+  font-weight: 500;
+  color: var(--ink);
+}
+
+.pc-ftr-copy {
+  font-size: 11px;
+  color: var(--taupe);
+  letter-spacing: 0.06em;
+}
+
+.pc-ftr-copy strong {
+  display: block;
+  margin-top: 4px;
+  color: var(--taupe);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.pc-soc-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 76px));
+  gap: 10px;
+}
+
+.pc-soc {
+  aspect-ratio: 1/1;
+  border-radius: 14px;
+  background: var(--bordeaux);
+  color: var(--off);
+  display: grid;
+  place-items: center;
+  transition: background var(--dur-fast), transform var(--dur-fast);
+}
+
+.pc-soc:hover {
+  background: var(--bordeaux2);
+  transform: translateY(-2px);
+}
+
+.pc-soc svg {
+  width: 24px;
+  height: 24px;
+  stroke: currentcolor;
+  fill: none;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.ftr-cols {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px 18px;
+  padding: 24px 0 32px;
+  border-top: 1px solid rgba(90, 26, 31, 0.16);
+}
+
+.ftr-cols h4 {
+  margin: 0 0 10px;
+  font-size: 11px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--bordeaux);
+  font-weight: 600;
+}
+
+.ftr-cols a,
+.ftr-cols p {
+  display: block;
+  margin: 0 0 7px;
+  font-size: 13px;
+  color: var(--taupe);
+}
+
+.ftr-cols a:hover {
+  color: var(--bordeaux);
+  text-decoration: underline;
+}
+
+.ftr-pays {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 10px;
+}
+
+.ftr-pays span {
+  border: 1px solid rgba(90, 26, 31, 0.3);
+  border-radius: 6px;
+  padding: 3px 8px;
+  font-size: 11px;
+  color: var(--bordeaux);
+  font-weight: 500;
+}
+
+.pc-ftr-word {
+  position: relative;
+  margin-top: 4px;
+  user-select: none;
+}
+
+.pc-ftr-word svg {
+  width: 100%;
+  height: auto;
+}
+
+.ftr-stamp {
+  position: absolute;
+  left: 2%;
+  bottom: 8px;
+  width: 72px;
+  height: 72px;
+  transform: rotate(-8deg);
+}

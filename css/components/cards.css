@@ -1,0 +1,218 @@
+/* LEYTI — Cartes (collections cadres muraux, produits, Cineraria, boutique, sceau) */
+.col-card {
+  position: relative;
+  display: block;
+  transition: transform var(--dur-med) ease;
+}
+
+.col-card::before {
+  content: '';
+  position: absolute;
+  top: -7px;
+  left: 50%;
+  transform: translateX(-50%) rotate(-1.5deg);
+  width: 44px;
+  height: 13px;
+  background: rgba(198, 164, 99, 0.46);
+  border: 1px solid rgba(74, 44, 29, 0.28);
+  box-shadow: 0 2px 5px rgba(34, 18, 14, 0.18);
+  z-index: 4;
+  pointer-events: none;
+}
+
+.col-card:nth-child(odd) {
+  transform: rotate(-0.85deg);
+}
+
+.col-card:nth-child(even) {
+  transform: rotate(0.75deg);
+}
+
+.col-card:hover {
+  transform: rotate(0deg) translateY(-4px);
+}
+
+.col-card .img-box {
+  aspect-ratio: 3/4.3;
+  padding: 8px;
+  background: var(--cream-frame);
+  border: 2px solid var(--brown);
+  box-shadow: var(--shadow-frame);
+  transition: box-shadow var(--dur-med) ease;
+}
+
+.col-card:hover .img-box {
+  box-shadow: inset 0 0 0 1px rgba(198, 164, 99, 0.75), 0 22px 36px -10px rgba(34, 18, 14, 0.42), 0 6px 14px rgba(34, 18, 14, 0.2);
+}
+
+.col-card.r .img-box {
+  aspect-ratio: 1/1.06;
+}
+
+.col-card .col-vid {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  will-change: transform;
+}
+
+.col-card h3 {
+  margin: 12px 0 0;
+  font: 500 14.5px/1.2 var(--serif);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--bordeaux);
+}
+
+.prod-card {
+  display: block;
+}
+
+.prod-card.wide {
+  grid-column: 1/-1;
+}
+
+.prod-card .img-box {
+  aspect-ratio: 3/4;
+}
+
+.prod-card.wide .img-box {
+  aspect-ratio: 16/10;
+}
+
+.prod-card .img-box:hover img {
+  transform: scale(1.04);
+}
+
+.prod-meta {
+  display: grid;
+  gap: 3px;
+  margin-top: 8px;
+  font-family: var(--serif);
+  color: var(--bordeaux);
+}
+
+.prod-meta b {
+  font-size: 13.5px;
+  font-weight: 500;
+  letter-spacing: 0.05em;
+  color: var(--taupe);
+}
+
+.prod-meta span {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--bordeaux);
+}
+
+.cin-card .img-box {
+  aspect-ratio: 3/4;
+}
+
+.cin-card h3 {
+  margin: 8px 0 2px;
+  font: 500 16px/1.2 var(--serif);
+  color: var(--off);
+}
+
+.cin-card p {
+  margin: 0;
+  font: italic 400 11.5px/1.35 var(--serif);
+  color: rgba(245, 237, 224, 0.78);
+}
+
+.sh-card {
+  display: block;
+  position: relative;
+}
+
+.sh-card .img-box {
+  aspect-ratio: 3/4;
+}
+
+.sh-card .img-box img {
+  opacity: 1;
+}
+
+.sh-badge {
+  position: absolute;
+  left: 8px;
+  top: 8px;
+  background: var(--cream);
+  color: var(--bordeaux);
+  padding: 3px 9px;
+  font-size: 10px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  font-weight: 600;
+}
+
+.sh-card h3 {
+  margin: 8px 0 2px;
+  font: 500 13.5px/1.25 var(--serif);
+  color: var(--ink);
+}
+
+.sh-card p {
+  margin: 0;
+  font: 600 14px/1.2 var(--serif);
+  color: var(--bordeaux);
+}
+
+.sh-plus {
+  position: absolute;
+  right: 8px;
+  bottom: 8px;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: var(--bordeaux);
+  color: var(--off);
+  font-size: 20px;
+  line-height: 1;
+  display: grid;
+  place-items: center;
+  box-shadow: 0 4px 12px rgba(30, 20, 18, 0.22);
+}
+
+.sh-plus:hover {
+  background: var(--bordeaux2);
+}
+
+.ly-stamp {
+  display: grid;
+  place-items: center;
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  background: var(--cream);
+  border: 1px solid rgba(90, 26, 31, 0.2);
+  box-shadow: 0 6px 20px rgba(30, 20, 18, 0.12);
+  position: relative;
+  pointer-events: none;
+}
+
+.ly-stamp svg:first-child {
+  width: 66px;
+  height: 66px;
+  animation: spin 22s linear infinite;
+}
+
+.ly-stamp .st-sym {
+  position: absolute;
+  width: 18px;
+  height: 18px;
+  color: var(--ink);
+}
+
+.col-stamp {
+  display: none;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+

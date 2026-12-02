@@ -1,0 +1,85 @@
+/* LEYTI — Formulaires (newsletter, commande, contact) */
+.com-news {
+  display: flex;
+  gap: 8px;
+  max-width: 360px;
+  margin: 0 auto;
+}
+
+.com-news input {
+  flex: 1;
+  min-width: 0;
+  height: 44px;
+  border: 1px solid var(--bordeaux);
+  background: transparent;
+  padding: 0 14px;
+  border-radius: var(--radius-pill);
+  color: var(--ink);
+}
+
+.com-news button {
+  height: 44px;
+  padding: 0 20px;
+  border-radius: var(--radius-pill);
+  background: var(--bordeaux);
+  color: var(--off);
+  font-weight: 600;
+  font-size: 12px;
+  letter-spacing: 0.12em;
+}
+
+.com-msg {
+  text-align: center;
+  font-size: 12.5px;
+  color: var(--bordeaux);
+  min-height: 1.2em;
+  margin: 8px 0 0;
+}
+
+.co-form {
+  display: grid;
+  gap: 12px;
+}
+
+.co-form label {
+  display: grid;
+  gap: 5px;
+  font-size: 11px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--bordeaux);
+  font-weight: 600;
+}
+
+.co-form input,
+.co-form select,
+.co-form textarea {
+  width: 100%;
+  min-height: 44px;
+  border: 1px solid rgba(90, 26, 31, 0.3);
+  border-radius: 10px;
+  padding: 10px 14px;
+  background: var(--white);
+  color: var(--ink);
+  font: inherit;
+  font-size: 14px;
+  text-transform: none;
+  letter-spacing: 0;
+}
+
+.co-box {
+  background: rgba(255, 255, 255, 0.7);
+  border: 1px solid rgba(90, 26, 31, 0.2);
+  padding: 16px;
+  border-radius: var(--radius);
+}
+
+.co-ok {
+  text-align: center;
+  padding: 36px 20px;
+  background: var(--white);
+  border: 1px solid rgba(90, 26, 31, 0.2);
+  border-radius: 16px;
+  max-width: 520px;
+  margin: 24px auto;
+}
