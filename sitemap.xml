@@ -7,21 +7,25 @@
   </url>
   <url>
     <loc>https://papy911.github.io/leyti/mentions-legales.html</loc>
+    <loc>https://papy911.github.io/leyti/pages/mentions-legales.html</loc>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
     <loc>https://papy911.github.io/leyti/cgv.html</loc>
+    <loc>https://papy911.github.io/leyti/pages/cgv.html</loc>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
     <loc>https://papy911.github.io/leyti/confidentialite.html</loc>
+    <loc>https://papy911.github.io/leyti/pages/confidentialite.html</loc>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
     <loc>https://papy911.github.io/leyti/livraison-retours.html</loc>
+    <loc>https://papy911.github.io/leyti/pages/livraison-retours.html</loc>
     <changefreq>yearly</changefreq>
     <priority>0.4</priority>
   </url>

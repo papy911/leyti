@@ -1,0 +1,27 @@
+{
+  "name": "leyti-store",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "LEYTI — Boutique streetwear africain premium à Dakar (site statique + admin)",
+  "scripts": {
+    "lint:js": "eslint js/",
+    "lint:css": "stylelint \"css/**/*.css\"",
+    "lint:html": "html-validate index.html 404.html admin/index.html pages/*.html",
+    "format": "prettier --write \"**/*.{html,css,js,json,md}\" \"!dist/**\" \"!node_modules/**\" \"!js/vendor/**\"",
+    "check:links": "node scripts/check-links.mjs",
+    "test:e2e": "playwright test",
+    "build": "node scripts/build.mjs",
+    "serve": "npx --yes serve . -l 4173"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.50.0",
+    "esbuild": "^0.24.2",
+    "eslint": "^9.18.0",
+    "html-validate": "^8.23.1",
+    "prettier": "^3.4.2",
+    "stylelint": "^16.14.1",
+    "stylelint-config-standard": "^37.0.0"
+  }
+}
+

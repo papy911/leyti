@@ -1,0 +1,189 @@
+/* LEYTI — Utilitaires, filets, labels & conteneurs média */
+.rprog {
+  position: fixed;
+  top: 0;
+  right: 2px;
+  width: 2.5px;
+  height: 100%;
+  z-index: var(--z-progress);
+  background: rgba(122, 92, 74, 0.65);
+  transform-origin: 50% 0;
+  transform: scaleY(0);
+  pointer-events: none;
+}
+
+.ann-bar {
+  background: var(--bordeaux);
+  color: var(--off);
+  text-align: center;
+  font-size: 10.5px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  padding: 7px 14px;
+  position: relative;
+  z-index: var(--z-ann);
+}
+
+.sec {
+  padding: 36px 16px;
+}
+
+.lbl {
+  margin: 0;
+  text-align: center;
+  font: 500 11px/1.2 var(--sans);
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  color: var(--bordeaux);
+}
+
+.serif-it {
+  font-family: var(--serif);
+  font-style: italic;
+  font-weight: 500;
+}
+
+.rule-bordeaux {
+  height: 3px;
+  width: 100%;
+  background: var(--bordeaux);
+}
+
+.rule-grad {
+  height: 1px;
+  width: 100%;
+  margin: 10px 0;
+  background: linear-gradient(90deg, transparent, rgba(90, 26, 31, 0.55) 20%, rgba(90, 26, 31, 0.55) 80%, transparent);
+}
+
+.rule-gold {
+  height: 1px;
+  width: 100%;
+  margin: 12px 0 0;
+  background: linear-gradient(90deg, transparent, rgba(245, 237, 224, 0.7) 18%, rgba(245, 237, 224, 0.7) 82%, transparent);
+}
+
+.img-box {
+  position: relative;
+  overflow: hidden;
+  background: var(--ph);
+}
+
+.img-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0;
+  transition: opacity 0.45s ease, transform 0.5s ease;
+  will-change: transform, opacity;
+}
+
+.img-box img.loaded {
+  opacity: 1;
+}
+
+.img-box .wipe {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  background: var(--ph);
+  transform-origin: right center;
+  pointer-events: none;
+  will-change: transform;
+}
+
+.ly-badge {
+  display: inline-block;
+  margin-bottom: 10px;
+  font-size: 11px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--bordeaux);
+  font-weight: 700;
+}
+
+.ly-lead {
+  font-size: 16px;
+  line-height: 1.75;
+  color: var(--ink);
+  margin: 0 0 18px;
+}
+
+.ly-text {
+  color: var(--taupe);
+  line-height: 1.7;
+  margin: 0 0 22px;
+}
+
+.ly-muted {
+  color: var(--taupe);
+  margin: 0;
+}
+
+.ly-empty {
+  text-align: center;
+  color: var(--taupe);
+  padding: 28px 0;
+}
+
+.ly-empty--lg {
+  padding: 40px 0;
+}
+
+.ly-center {
+  text-align: center;
+}
+
+.ly-mt-sm {
+  margin-top: 8px;
+}
+
+.ly-mt-md {
+  margin-top: 14px;
+}
+
+.ly-mt-lg {
+  margin-top: 22px;
+}
+
+.ly-mt-xl {
+  margin-top: 54px;
+}
+
+.ly-subhead {
+  font: 500 28px/1.1 var(--serif);
+  color: var(--bordeaux);
+  margin: 0;
+}
+
+.ly-card-col {
+  display: grid;
+  gap: 14px;
+}
+
+.ly-card-box {
+  background: var(--white);
+  border: 1px solid rgba(90, 26, 31, 0.2);
+  border-radius: 14px;
+  padding: 20px;
+}
+
+.ly-card-box h2 {
+  margin: 0 0 8px;
+  font-family: var(--serif);
+  color: var(--bordeaux);
+}
+
+.ly-card-box--narrow {
+  max-width: 720px;
+}
+
+.ly-btn-auto {
+  width: auto;
+  display: inline-flex;
+}
+
+.ly-wa-link {
+  background: #25d366;
+  border-color: #25d366;
+}
